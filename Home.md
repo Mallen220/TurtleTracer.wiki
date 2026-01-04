@@ -15,7 +15,7 @@
 - [Installation Guide](Installation)
 - [Getting Started](Getting-Started)
 - [Feature Guide](Features)
-- [Configuration & Settings](Configuration)
+- [Configuration & Settings](Configuration-&-Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Exporting Code](Exporting-Code)
 - [Contributing](Contributing)
